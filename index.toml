@@ -566,11 +566,6 @@ hash = "c56bdfdff344a0dc6f316aa24a5a9aea47e993af97dd332f24d2e247fe61324b"
 metafile = true
 
 [[files]]
-file = "mods/reds-more-structures.pw.toml"
-hash = "0c5bf150074a22b5f423652757cfb4d2d5d5f0974dbc9357c90329de3b3db512"
-metafile = true
-
-[[files]]
 file = "mods/remove-terralith-intro-message.pw.toml"
 hash = "2e9dead89853555c8d909fe2549af2db5e5051c690fae695df93d2369aa8314c"
 metafile = true
