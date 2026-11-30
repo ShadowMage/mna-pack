@@ -1,0 +1,13 @@
+name = "mna-pack"
+author = "jack"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "b35b4a1806485ecbd983fea786f311f0c63d9b0f1fa761773f9c04a2cd861867"
+
+[versions]
+forge = "47.4.29"
+minecraft = "1.20.1"

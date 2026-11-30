@@ -1,0 +1,13 @@
+name = "Twilight's Flavor & Delight"
+filename = "twilightdelight-2.2.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/d6cSefpO/versions/KneU49ff/twilightdelight-2.2.9.jar"
+hash-format = "sha512"
+hash = "1b47843bcb0376a48aafb38bdea78881fc0486f7732f5c17b425a17377177390fea2080c037ba5e603dd84c210749f7ccaea7bbf6e42e513d45697e5736174d8"
+
+[update]
+[update.modrinth]
+mod-id = "d6cSefpO"
+version = "KneU49ff"

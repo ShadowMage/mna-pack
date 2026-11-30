@@ -1,0 +1,13 @@
+name = "MnAOverpowered"
+filename = "mnaoverpowered-1.20.1-0.11.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0e91c18edbdc46965956e3d406c573f0eaae5242"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9098455
+project-id = 1374012

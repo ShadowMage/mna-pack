@@ -1,0 +1,13 @@
+name = "Species"
+filename = "species-4.1_1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/s5d4P01r/versions/nX7PU7T1/species-4.1_1.20.1.jar"
+hash-format = "sha512"
+hash = "097b4e60b209fcbba454287acf6e096561b89049b770990654f0c268b72b040c04923d85f04e646bcf60f69a086190acc84888305f183640f84cd8629c03b1ed"
+
+[update]
+[update.modrinth]
+mod-id = "s5d4P01r"
+version = "nX7PU7T1"

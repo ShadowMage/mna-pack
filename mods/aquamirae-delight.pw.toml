@@ -1,0 +1,13 @@
+name = "Aquamirae Delight"
+filename = "aquamirae_delight-3.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cCXV545X/versions/RF8zoo2D/aquamirae_delight-3.0-forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "f72618e6e94c48231203a42d533a55cc38e277f396b2726c01f48ddeb5f0e97622a02a727b7032ccc84212c55bf1dadcb9e1a1fcf8214de80f2a1d03bdb23c91"
+
+[update]
+[update.modrinth]
+mod-id = "cCXV545X"
+version = "RF8zoo2D"
