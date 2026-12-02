@@ -1,0 +1,13 @@
+name = "NaNny"
+filename = "NaNny-1.0.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/6EpIGT2g/versions/xmdj69Pa/NaNny-1.0.1.jar"
+hash-format = "sha512"
+hash = "2af88c417772d37a43d77d172cd56f509b7c762cf1bc8f0200facc9fd6232b4076184065bd0f9c1b48f6611cdc7ff2a9d10751f2025244fca29be4c591cea7a8"
+
+[update]
+[update.modrinth]
+mod-id = "6EpIGT2g"
+version = "xmdj69Pa"
