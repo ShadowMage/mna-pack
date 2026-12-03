@@ -601,6 +601,11 @@ hash = "541ce7ed54df296728b2277396348b13812300b3f1590464e8b8edde5e1f50be"
 metafile = true
 
 [[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "8cad1023bbc6e5c13961de6248a88b91538f3ad315dfdbb40c969e25606d98eb"
+metafile = true
+
+[[files]]
 file = "mods/netherportalfix.pw.toml"
 hash = "832184ddd91539e06f1e176eed000a59c4a9ee81aa0447c4caedf98dc6c0f192"
 metafile = true
