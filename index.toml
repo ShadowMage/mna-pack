@@ -301,6 +301,11 @@ hash = "0f603b9111e8d26ff6b7c933dbce283d740fd24c2205606a65a140d7a13250ca"
 metafile = true
 
 [[files]]
+file = "mods/entityculling.pw.toml"
+hash = "b029a0376e3d2c81c7bf4de2429b6ae3004698f8d71110413122f3f302750186"
+metafile = true
+
+[[files]]
 file = "mods/explorify.pw.toml"
 hash = "133a8fa53146424351e19d604b1d47a100797a3361b8cb3c2ee8971ee84f63b4"
 metafile = true
@@ -721,6 +726,11 @@ hash = "7f073e56ebad4ad34119c1502b62f9e70526bbe6e8a8550a6bffdaebcda45aa1"
 metafile = true
 
 [[files]]
+file = "mods/servercore.pw.toml"
+hash = "874a064efc37398f5818a38666ea31263bd65ed0478b519b819f7a361bd0893e"
+metafile = true
+
+[[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "cf7a74f1dc2b92c23430582584f52ed813e989ca924df89b7c80e47abed59fbc"
 metafile = true
@@ -758,6 +768,11 @@ metafile = true
 [[files]]
 file = "mods/species.pw.toml"
 hash = "362ec94d1715f37ecd48bc37b4e3442be4960a186346d89d92e473125cb33580"
+metafile = true
+
+[[files]]
+file = "mods/starlight-forge.pw.toml"
+hash = "985d34e70842a5c8e0a8a4e35be894e5f5c6d0dcbe25f2a8f74a45616d32be33"
 metafile = true
 
 [[files]]
@@ -908,4 +923,9 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-witch-huts.pw.toml"
 hash = "48f6072913910cc732d977696873ae076f073fff1b0625583cd28ca3c15aaaff"
+metafile = true
+
+[[files]]
+file = "mods/zfastnoise.pw.toml"
+hash = "4f829158878800d8074797e45d8dab696b3fab16f5395dfec66b5e0be3d109fb"
 metafile = true
