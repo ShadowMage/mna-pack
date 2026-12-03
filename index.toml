@@ -476,6 +476,11 @@ hash = "81b6623e1b26e554681269fcc127cf01b2a03a8d9828b2a2f7d8209857066da7"
 metafile = true
 
 [[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "3dab61e009e036bdd4b48a50d11fcfc6a6b61a4b600b3b791090af4a1d1e8a50"
+metafile = true
+
+[[files]]
 file = "mods/log-begone.pw.toml"
 hash = "dce6fa268df602cfa84ed377a253c80a1492994d5eeadde732fb74f72ecc742f"
 metafile = true
