@@ -511,6 +511,11 @@ hash = "8fab7911c6499975adaf9193d2afc760b8e35159615e506d748df16a236b0592"
 metafile = true
 
 [[files]]
+file = "mods/memoryleakfix.pw.toml"
+hash = "ade41e4315735aa9116a0222b332e03d3f8df6eea301764d40d0bdc40f5e8689"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "97a0aa0bfbad2bc5ae3e3454033df72c54b0e3ad45b95ecde451804a77a9eb0b"
 metafile = true
