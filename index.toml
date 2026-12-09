@@ -686,6 +686,11 @@ hash = "e7b0b4347c718c5b6ba50334d950a7f004348bfeb0dfd2b747c1f35d3145c966"
 metafile = true
 
 [[files]]
+file = "mods/rechiseled-chipped.pw.toml"
+hash = "6af285015ea2334c081b1e5da044dddb019466ece2a184ccf7d46328a08bde7d"
+metafile = true
+
+[[files]]
 file = "mods/rechiseled.pw.toml"
 hash = "c56bdfdff344a0dc6f316aa24a5a9aea47e993af97dd332f24d2e247fe61324b"
 metafile = true
