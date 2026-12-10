@@ -1,0 +1,13 @@
+name = "Gifts of Giving"
+filename = "giftsofgiving-forge-1.20.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1GIfjqZQ/versions/tTgfMZas/giftsofgiving-forge-1.20.1-1.1.1.jar"
+hash-format = "sha512"
+hash = "3a080de3792b72c87d2a2439f3f699be44548e6b47b26467e4621d10367c5b51554598e1f7e482ba1c8e99d4311c89ad7b8e84ac632ce9794e192d16ed65f2dc"
+
+[update]
+[update.modrinth]
+mod-id = "1GIfjqZQ"
+version = "tTgfMZas"
