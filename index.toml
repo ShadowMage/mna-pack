@@ -591,6 +591,11 @@ hash = "8b2ccdad103cc06f03613e0df6654459159707596467b685d98920cbdc27db08"
 metafile = true
 
 [[files]]
+file = "mods/music-disc-maker.pw.toml"
+hash = "1e0a4ac61e2e8cc1cdd5a551431ead458eca7d707d3a7ff7aa06b0f3f857efbf"
+metafile = true
+
+[[files]]
 file = "mods/my-nethers-delight.pw.toml"
 hash = "250e7da18fa48c84c4dd0d663ffb66d3c3d57865c96e1cc6f14c0b901bc2a571"
 metafile = true
