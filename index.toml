@@ -56,6 +56,11 @@ hash = "8e8707ea278658a5fb3c6a4733377e84161d5b07eaaf14e263df8d1c10f27343"
 metafile = true
 
 [[files]]
+file = "mods/alexs-caves-tectonic-fix.pw.toml"
+hash = "19447054230244929252a70fe06a7608f7f978ecb927c3dcc62a57ca7de369b2"
+metafile = true
+
+[[files]]
 file = "mods/alexs-caves.pw.toml"
 hash = "fb27b11ac5530247eb26ef9a59ed0959596acd994d635c5ebcc385ae1682a792"
 metafile = true
